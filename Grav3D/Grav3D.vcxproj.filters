@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CudaCompile Include="main.cu" />
+    <CudaCompile Include="GPU_FMMTree.cu">
+      <Filter>Objects_GPU</Filter>
+    </CudaCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Camera">
+      <UniqueIdentifier>{56296f18-2919-4d7e-93b6-10e84601503e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics">
+      <UniqueIdentifier>{c9e3a24c-d752-4dca-ab89-1522cffb5397}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics">
+      <UniqueIdentifier>{f85e8e94-31e1-4e81-8a7e-a7f3d1a3088a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Rays">
+      <UniqueIdentifier>{2c2894d3-48f7-42a4-9751-2a47b9bc80df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Collision">
+      <UniqueIdentifier>{a989d4c8-3590-4990-b6cc-64c42530e933}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Gravity">
+      <UniqueIdentifier>{2de04c0e-7717-4860-a7b7-6362c4f56cef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Objects CPU">
+      <UniqueIdentifier>{c16b5a96-abb0-4c67-bdce-1e2fa26bc6f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Objects_GPU">
+      <UniqueIdentifier>{9f87f042-7e7d-4d42-a971-52705f375542}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Configuration">
+      <UniqueIdentifier>{fc5fe6e0-3db6-4b51-b6e4-b7d37c0e60fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Calculs">
+      <UniqueIdentifier>{c1c571be-28ee-48f1-af08-d01d1b710f9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Conditions initiales">
+      <UniqueIdentifier>{b85928b2-ad74-4598-96a3-b94b75d312ac}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="conf.h">
+      <Filter>Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="FMMNode.h">
+      <Filter>Objects CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="HardSpheres.h">
+      <Filter>Objects CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="FMMTree.h">
+      <Filter>Objects CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="GPU_FMMTree.cuh">
+      <Filter>Objects_GPU</Filter>
+    </ClInclude>
+    <ClInclude Include="GPU_FMMNode.cuh">
+      <Filter>Objects_GPU</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="FMMTree.cpp">
+      <Filter>Objects CPU</Filter>
+    </ClCompile>
+    <ClCompile Include="HardSpheres.cpp">
+      <Filter>Objects CPU</Filter>
+    </ClCompile>
+    <ClCompile Include="window.cpp">
+      <Filter>Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="CI.cpp">
+      <Filter>Conditions initiales</Filter>
+    </ClCompile>
+    <ClCompile Include="Multipolar.cpp">
+      <Filter>Physics\Gravity</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
